@@ -4,25 +4,30 @@
 
   <h1>SAI SUHAS Y</h1>
 
-  <p><strong>Software Engineer</strong> &nbsp;·&nbsp; C# &nbsp;·&nbsp; .NET 10 &nbsp;·&nbsp; MySQL</p>
-
-  <p><em>Building reliable software solutions through thoughtful engineering, clean architecture and continuous learning.</em></p>
+  <p>
+    <strong>Software Engineer</strong> at <a href="https://www.dhruvtss.in/">Dhruv Technology &amp; System Solutions</a>
+    <br />
+    <sub>C# &nbsp;·&nbsp; .NET 10 &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Tailwind CSS</sub>
+  </p>
 
   <p>
     <a href="https://www.linkedin.com/in/saisuhas-y/" aria-label="LinkedIn profile of SAI SUHAS Y">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="22" height="22" align="absmiddle" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn logo" width="16" height="16" align="absmiddle" />
+      &nbsp;LinkedIn
     </a>
-    &nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://github.com/SAISUHAS-Y" aria-label="GitHub profile of SAI SUHAS Y">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F0F6FC" />
         <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/0D1117" />
-        <img src="https://cdn.simpleicons.org/github/F0F6FC" alt="GitHub" width="22" height="22" align="absmiddle" />
+        <img src="https://cdn.simpleicons.org/github/F0F6FC" alt="GitHub logo" width="16" height="16" align="absmiddle" />
       </picture>
+      &nbsp;GitHub
     </a>
-    &nbsp;&nbsp;&nbsp;
-    <a href="mailto:saisuhaskampli@gmail.com" aria-label="Send email to SAI SUHAS Y">
-      <img src="https://cdn.simpleicons.org/gmail/3FB950" alt="Email" width="22" height="22" align="absmiddle" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="mailto:saisuhaskampli@gmail.com" aria-label="Email SAI SUHAS Y">
+      <img src="https://cdn.simpleicons.org/gmail/3FB950" alt="Email logo" width="16" height="16" align="absmiddle" />
+      &nbsp;Email
     </a>
   </p>
 
@@ -32,140 +37,99 @@
 
 ## About Me
 
-I am a **Software Engineer** at [Dhruv Technology & System Solutions Private Limited](https://www.dhruvtss.in/), where I contribute to enterprise **POS**, **CRM**, and **HRMS** software products. My day-to-day production work centers on **C#**, **.NET 10**, and **MySQL**, with responsibilities spanning both frontend and backend development.
+Software Engineer at [Dhruv Technology & System Solutions Private Limited](https://www.dhruvtss.in/), contributing to frontend and backend development across enterprise **POS**, **CRM**, and **HRMS** applications.
 
-Alongside my professional role, I am actively interested in modern full-stack engineering — strengthening my frontend skills through personal learning and building backend projects in the Java ecosystem.
+My professional work spans **C#**, **.NET 10**, **MySQL**, **React**, **TypeScript**, and **Tailwind CSS**, with a focus on building clean, maintainable, and scalable software for real-world business workflows. Alongside my role, I pursue hands-on backend development and continuous learning in the Java ecosystem.
 
 ---
 
 ## Professional Experience
 
-### Software Engineer — [Dhruv Technology & System Solutions Private Limited](https://www.dhruvtss.in/)
+### Software Engineer · [Dhruv Technology & System Solutions Private Limited](https://www.dhruvtss.in/)
 
-`October 2025 – Present` &nbsp;|&nbsp; **Production Stack:** C# · .NET 10 · MySQL
+`October 2025 – Present` &nbsp;·&nbsp; India
 
-Contributing as a member of the product engineering team across the **INNTRYX** product suite:
+Contributing to frontend and backend development across the **INNTRYX** product ecosystem.
 
-- **INNTRYX POS** — Contributing to frontend and backend development supporting cloud-based point-of-sale operations.
-- **INNTRYX CRM** — Supporting frontend and backend feature development for customer relationship workflows.
-- **INNTRYX HRMS** — Contributing to frontend and backend enhancements for human resource management workflows.
+- **INNTRYX POS**
+  - Point-of-sale product development.
+  - Frontend and backend feature contributions.
+  - Restaurant operations and business workflows.
 
-> *Professional source code, architecture, and product details are proprietary and are not hosted on this public profile.*
+- **INNTRYX CRM**
+  - Customer relationship management development.
+  - Frontend and backend feature contributions.
+  - Customer and sales workflow improvements.
+
+- **INNTRYX HRMS**
+  - Human resource management product development.
+  - Frontend and backend feature contributions.
+  - Workforce and employee management workflows.
 
 ---
 
 ## Professional Technology Stack
 
-<sub>Technologies used in my production engineering work at Dhruv Technology & System Solutions.</sub>
+<p><sub>Technologies used across my professional frontend and backend engineering work at Dhruv TSS.</sub></p>
 
-<br />
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C# logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>C#</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" alt=".NET logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>.NET&nbsp;10</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>MySQL</strong>
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C# official logo" width="40" height="40" /><br />
-      <strong>C#</strong>
-    </td>
-    <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" alt=".NET logo" width="40" height="40" /><br />
-      <strong>.NET 10</strong>
-    </td>
-    <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL official logo" width="40" height="40" /><br />
-      <strong>MySQL</strong>
-    </td>
-  </tr>
-</table>
-
----
-
-## Personal Learning Stack
-
-<sub>Technologies I am actively learning and practicing independently — <strong>not</strong> part of my production stack at Dhruv TSS.</sub>
-
-<br />
-
-<table>
-  <tr>
-    <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React official logo" width="40" height="40" /><br />
-      <strong>React</strong>
-    </td>
-    <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript official logo" width="40" height="40" /><br />
-      <strong>TypeScript</strong>
-    </td>
-    <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS official logo" width="40" height="40" /><br />
-      <strong>Tailwind CSS</strong>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>React</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>TypeScript</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Tailwind&nbsp;CSS</strong>
+</p>
 
 ---
 
 ## Java Backend Development
 
-<sub>Personal projects, practical development, and hands-on backend learning (separate from my professional C# / .NET 10 role).</sub>
+<p><sub>Personal projects, practical backend development, and continuous learning.</sub></p>
 
-<br />
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Java</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="Spring Boot logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Spring&nbsp;Boot</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" alt="Hibernate logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Hibernate</strong>
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java official logo" width="38" height="38" /><br />
-      <sub><strong>Java</strong></sub>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="Spring Boot official logo" width="38" height="38" /><br />
-      <sub><strong>Spring Boot</strong></sub>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Framework logo" width="38" height="38" /><br />
-      <sub><strong>Spring MVC</strong></sub>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" alt="Hibernate official logo" width="38" height="38" /><br />
-      <sub><strong>Hibernate</strong></sub>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="Apache Maven official logo" width="38" height="38" /><br />
-      <sub><strong>Maven</strong></sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Framework logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Spring&nbsp;Framework</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="Apache Maven logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Maven</strong>
+</p>
 
-- **Also practiced in personal Java projects:** **Spring Data JPA**, **JDBC**, and **Servlets & JSP**.
-- **Public practice repositories:** Currently undergoing repository hygiene and security cleanup before being linked here.
+<p>
+  <code>Spring&nbsp;MVC</code> &nbsp;·&nbsp; <code>Spring&nbsp;Data&nbsp;JPA</code> &nbsp;·&nbsp; <code>JDBC</code> &nbsp;·&nbsp; <code>Servlets&nbsp;&amp;&nbsp;JSP</code>
+</p>
 
 ---
 
 ## Featured Projects
 
-| Project | Visibility | Summary | Status |
-|---|---|---|---|
-| **BloodFlow** | Private Personal Project | A personal full-stack blood bank management platform. Repository and internal documentation remain private. | Private |
-| **User-Profile-Management** | Personal Java Backend Project | RESTful backend application built with **Java 21**, **Spring Boot**, **Spring Data JPA**, **Hibernate**, and **MySQL** featuring CRUD endpoints and global exception handling. | Link withheld pending security cleanup |
+### BloodFlow &nbsp;<sub><code>Private</code> · <code>Personal Project</code></sub>
 
-<sub>*Note: Additional public Java repositories (including **Vehicle-Management-Portal**) are intentionally omitted from featured promotion until scheduled documentation and credential-hygiene remediation are complete.*</sub>
+A private personal full-stack blood bank management platform. Repository and internal documentation remain private.
 
----
-
-## Currently Learning
-
-Focusing on modern frontend fundamentals through independent practice:
-
-- **React** — Component-driven UI development and state management.
-- **TypeScript** — Static typing and safer frontend codebases.
-- **Tailwind CSS** — Responsive, utility-first interface styling.
+<sub><em>Public Java repositories (including <strong>User-Profile-Management</strong>) are kept unlinked pending credential and documentation cleanup.</em></sub>
 
 ---
 
-## GitHub Activity
+## Currently Exploring
 
-My public contribution history is displayed directly in GitHub's native contribution calendar below this profile.
-
-<sub>*Third-party "Top Languages" and streak cards are intentionally omitted: my professional **C# / .NET 10** work resides in private company repositories, so automated public-repo charts would not accurately reflect my day-to-day stack — and native GitHub rendering avoids broken external widgets.*</sub>
+- **Modern frontend engineering**
+- **Backend architecture**
+- **API development**
+- **Software quality and maintainability**
 
 ---
 
@@ -176,20 +140,20 @@ My public contribution history is displayed directly in GitHub's native contribu
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F0F6FC" />
       <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/0D1117" />
-      <img src="https://cdn.simpleicons.org/github/F0F6FC" alt="GitHub logo" width="18" height="18" align="absmiddle" />
+      <img src="https://cdn.simpleicons.org/github/F0F6FC" alt="GitHub" width="18" height="18" align="absmiddle" />
     </picture>
-    &nbsp;<strong>GitHub</strong> — github.com/SAISUHAS-Y
+    &nbsp;<strong>GitHub</strong>
   </a>
-</p>
-<p>
+  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/saisuhas-y/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn logo" width="18" height="18" align="absmiddle" />
-    &nbsp;<strong>LinkedIn</strong> — linkedin.com/in/saisuhas-y
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="18" height="18" align="absmiddle" />
+    &nbsp;<strong>LinkedIn</strong>
   </a>
 </p>
+
 <p>
   <a href="mailto:saisuhaskampli@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/3FB950" alt="Email logo" width="18" height="18" align="absmiddle" />
-    &nbsp;<strong>Email</strong> — saisuhaskampli@gmail.com
+    <img src="https://cdn.simpleicons.org/gmail/3FB950" alt="Email" width="18" height="18" align="absmiddle" />
+    &nbsp;<strong>saisuhaskampli@gmail.com</strong>
   </a>
 </p>
