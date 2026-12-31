@@ -40,7 +40,7 @@ I have six public Java repositories with 38 projects between them. Two are stand
 </picture>
 </p>
 
-I also have a private project, BloodFlow, a full-stack platform for managing a blood bank.
+My largest project is BloodFlow, a blood bank platform I'm building with Java, Spring Boot and Angular. It's still in progress, and the repository is private.
 
 ### What I'm learning
 
@@ -67,15 +67,11 @@ I develop features across the INNTRYX suite, usually from the React screen throu
 </picture>
 </p>
 
-### What I've built in the HRMS
+### INNTRYX POS
 
-- **Attendance:** clock-in and break tracking, working hours and overtime calculations, correction requests, and location checks for clocking in
-- **Leave and shift rosters:** leave screens and a leave calendar, date validation, and roster planning with shift changes
-- **Reports:** more than 15 reports on attendance, leave, rosters and headcount, with search, filters, and CSV and PDF export
-- **Dashboards:** role-based views for employees and HR, and a dashboard of key workforce figures and pending approvals
-- **Onboarding and employee records:** setting up new organisations and employees, mobile number verification, identity and bank detail validation, profiles, and resignations
+INNTRYX POS is a cloud system for running restaurants, cafés, bars, hotels and cloud kitchens. It brings billing, kitchen orders, inventory and order management together, so dine-in, takeaway and delivery all run from one place. Owners can also follow sales and performance through reports.
 
-### What I've built in the POS
+**What I've built**
 
 - **Public website:** responsive home, product, FAQ and contact pages that work well on phones, tablets and desktops
 - **Faster loading:** splitting the app so public visitors download only the pages they need, with lighter image formats and fonts
@@ -83,9 +79,21 @@ I develop features across the INNTRYX suite, usually from the React screen throu
 - **Demo booking:** letting restaurants ask for a demo at a date and time that suits them, with validation on the form
 - **Connection to the HRMS:** API endpoints that bring a business's existing details and locations across from the POS, so they don't have to be entered again
 
-### The CRM
+### INNTRYX HRMS
 
-The CRM gives sales teams one place to manage customer relationships and keep track of each sale. It uses the same foundations as the rest of the suite: a React and TypeScript frontend, .NET services and MySQL.
+INNTRYX HRMS helps companies manage their people, from the day someone joins to the day they leave. It keeps employee records, attendance, leave and shift rosters in one connected system, so employees can handle everyday requests themselves and HR teams and managers can see what needs their attention.
+
+**What I've built**
+
+- **Attendance:** clock-in and break tracking, working hours and overtime calculations, correction requests, and location checks for clocking in
+- **Leave and shift rosters:** leave screens and a leave calendar, date validation, and roster planning with shift changes
+- **Reports:** more than 15 reports on attendance, leave, rosters and headcount, with search, filters, and CSV and PDF export
+- **Dashboards:** role-based views for employees and HR, and a dashboard of key workforce figures and pending approvals
+- **Onboarding and employee records:** setting up new organisations and employees, mobile number verification, identity and bank detail validation, profiles, and resignations
+
+### INNTRYX CRM
+
+INNTRYX CRM gives sales teams one place to manage customer relationships and keep track of each sale. It helps a business stay organised as its customer list grows, so conversations and follow-ups don't get lost. It uses the same foundations as the rest of the suite: a React and TypeScript frontend, .NET services and MySQL.
 
 ### How I work
 
@@ -106,33 +114,14 @@ The CRM gives sales teams one place to manage customer relationships and keep tr
 
 ## Projects
 
+What I build in my own time, from a full platform to smaller applications that each focus on one part of Java development.
+
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/projects-phone.svg" />
-  <img src="./assets/projects.svg" width="100%" alt="User Profile Management: a REST API for creating, finding, updating and deleting user records, built with Java 21, Spring Boot 3.4, Spring Data JPA and MySQL. Vehicle Management Portal: a server-rendered web app for keeping vehicle records, built with Spring MVC, Hibernate, JSP and MySQL. BloodFlow: a full-stack platform for managing a blood bank, in a private repository." />
+  <img src="./assets/projects.svg" width="100%" alt="BloodFlow, in progress: a system for the daily work of a blood bank, from donors and testing to stock and hospital requests, with a Java and Spring Boot backend, an Angular frontend, PostgreSQL, Kafka, Docker and Kubernetes. The platform is in place and the business features come next. User Profile Management: the backend for an app that stores people's details, built with Java 21, Spring Boot, Spring Data JPA and MySQL. Vehicle Management Portal: a web app for keeping a list of vehicles, built with Java, Spring MVC, Hibernate, JSP and MySQL. Shopping Cart: a console app that models how an online shop links customers, carts and products, built with Java, Hibernate, MySQL and Maven." />
 </picture>
 </p>
-
-<details>
-<summary><b>How User Profile Management is built</b></summary>
-<br />
-
-- Controller, service and repository layers, with the service defined behind an interface
-- One wrapper for successful responses, so clients always get a status, a message and the data in the same shape
-- A central exception handler that turns a missing user into a clear 404 response
-- Queries by ID, by name and by a range of marks, using Spring Data JPA
-
-</details>
-
-<details>
-<summary><b>How Vehicle Management Portal is built</b></summary>
-<br />
-
-- Spring MVC configured in Java, with controller, service and repository layers
-- JSP pages for adding, listing and updating vehicles
-- Hibernate through the JPA EntityManager, with explicit transactions and MySQL for storage
-
-</details>
 
 ## My Java full stack journey
 

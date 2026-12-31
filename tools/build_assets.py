@@ -217,35 +217,89 @@ def stack():
     p.save("stack-phone.svg")
 
 
-# ---- Projects --------------------------------------------------------------------
-API = [("POST", "/users"), ("GET", "/users"), ("GET", "/users/{userId}"), ("PUT", "/users/{userId}"), ("DELETE", "/users/{userId}"), ("GET", "/users/marks/{marks1}/{marks2}")]
-VERB = {"GET": BLUE, "POST": MINT, "PUT": AMBER, "DELETE": "#FF8A7A"}
-def head(p, x, y, w, title, tech, desc, col):
-    p.text(x, y, title, 20, "bold").text(x, y + 23, tech, 13.5, fill=col)
-    return p.para(x, y + 54, desc, w, 15)
-def users(p, x, y, w, h):
-    p.rect(x, y, w, h, 16, BG, LINE)
-    e = head(p, x + 24, y + 40, w - 48, "User Profile Management", "Java 21, Spring Boot 3.4, Spring Data JPA, MySQL", "A REST API for creating, finding, updating and deleting user records.", MINT)
-    ty = e + 22; p.rect(x + 24, ty, w - 48, len(API) * 28 + 20, 10, CARD, LINE)
-    for i, (v, path) in enumerate(API):
-        p.text(x + 40, ty + 29 + i * 28, v, 13, "mono", VERB[v]).text(x + 104, ty + 29 + i * 28, path, 13, "mono", "#D5DAE8")
-def vehicle(p, x, y, w, h):
-    p.rect(x, y, w, h, 16, BG, LINE)
-    e = head(p, x + 24, y + 40, w - 48, "Vehicle Management Portal", "Java, Spring MVC, Hibernate, JSP, MySQL", "A web app for keeping vehicle records, with pages rendered on the server.", AMBER)
-    steps, bx, gap = ["JSP", "Controller", "Service", "Repository"], x + 24, 16
-    pad = (w - 48 - gap * 3 - sum(width(s, 12.5, "bold") for s in steps)) / 8
-    for i, s in enumerate(steps):
-        bw = width(s, 12.5, "bold") + pad * 2
-        p.rect(round(bx, 1), e + 20, round(bw, 1), 32, 8, CARD, LINE).text(bx + pad, e + 40.5, s, 12.5, "bold", "#D5DAE8")
-        if i < 3: p.add(f'<path d="M{bx+bw+3:.1f} {e+36}h{gap-6}m-4 -3.500l4 3.500l-4 3.500" fill="none" stroke="{AMBER}" stroke-width="1.500"/>')
-        bx += bw + gap
-def blood(p, x, y, w, h):
-    p.rect(x, y, w, h, 16, BG, LINE)
-    head(p, x + 24, y + 40, w - 48, "BloodFlow", "Personal project, private repository", "A full-stack platform for managing a blood bank.", "#FF8A7A")
+# ---- Projects: one feature card and three smaller ones ----------------------------
+INK, CREAM, RED = "#111930", "#F6F2E9", "#FF7F6E"
+def art_blood(p):   # 300 x 150
+    p.rect(118, 18, 164, 116, 12, INK)
+    for i, (g, w) in enumerate((("A+", 78), ("O+", 98), ("B+", 54), ("AB+", 34))):
+        p.text(132, 45 + i * 24, g, 11.5, "bold", "#C3CADC").rect(166, 36 + i * 24, 102, 10, 5, SOFT).rect(166, 36 + i * 24, w, 10, 5, RED)
+    p.add(f'<path d="M72 14C96 50 116 72 116 96a44 44 0 0 1-88 0C28 72 48 50 72 14Z" fill="{CREAM}"/>')
+    p.add(f'<path d="M40 98h16l8-20 13 38 9-18h18" fill="none" stroke="#D9402E" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>')
+def art_user(p):
+    p.rect(92, 14, 150, 100, 12, "#0C1222", extra='fill-opacity=".35"').rect(58, 32, 170, 104, 12, INK)
+    p.add(f'<circle cx="92" cy="70" r="20" fill="{MINT}"/><circle cx="92" cy="64" r="7" fill="{INK}"/><path d="M79 82a13 11 0 0 1 26 0z" fill="{INK}"/>')
+    p.rect(124, 56, 84, 8, 4, CREAM).rect(124, 72, 58, 7, 3.5, "#5C6A92")
+    p.rect(74, 106, 62, 14, 7, SOFT).rect(144, 106, 42, 14, 7, SOFT)
+    p.add(f'<circle cx="228" cy="38" r="17" fill="{CREAM}"/><path d="M220 38l6 6 11-12" fill="none" stroke="#14805E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')
+def art_car(p):
+    p.rect(30, 121, 240, 5, 2.5, "#7A4B00", extra='fill-opacity=".45"')
+    p.add(f'<path d="M44 114V92c0-9 6-14 15-16l28-6 26-29c5-5 10-7 17-7h52c8 0 13 3 18 9l22 27 26 6c9 2 14 8 14 17v15c0 4-3 6-6 6H50c-4 0-6-2-6-6z" fill="{INK}"/>')
+    p.add(f'<path d="M104 70l20-22c3-3 5-4 9-4h17v26zM160 44h20c5 0 8 2 11 5l17 21h-48z" fill="{CREAM}"/><path d="M160 84h16" stroke="#5C6A92" stroke-width="4" stroke-linecap="round"/><rect x="246" y="84" width="16" height="9" rx="4" fill="{CREAM}"/>')
+    for x in (92, 212): p.add(f'<circle cx="{x}" cy="116" r="20" fill="{AMBER}"/><circle cx="{x}" cy="116" r="16" fill="#0C1222"/><circle cx="{x}" cy="116" r="7" fill="{CREAM}"/>')
+def art_cart(p):
+    p.rect(118, 26, 34, 40, 5, CREAM).rect(156, 14, 36, 52, 5, "#FFD08A").rect(196, 34, 28, 32, 5, "#BFF0DF")
+    p.add(f'<path d="M62 30h22l24 74h112" fill="none" stroke="{INK}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 58h142l-14 38H108z" fill="{INK}"/>')
+    p.add('<path d="M132 66l4 22M160 66l1 22M188 66l-2 22M214 66l-6 22" stroke="#5C6A92" stroke-width="4" stroke-linecap="round"/>')
+    for x in (126, 206): p.add(f'<circle cx="{x}" cy="124" r="12" fill="{INK}"/><circle cx="{x}" cy="124" r="4.500" fill="{CREAM}"/>')
+
+FEATURE = ("BloodFlow", "In progress", RED, art_blood,
+    "A system for the daily work of a blood bank, from donors and testing to stock and hospital requests. The platform is in place, and the business features come next.",
+    ["Java and Spring Boot backend, split into clear modules and services", "Angular frontend, designed first as a clickable mockup", "Automated builds, containers and monitoring, all running locally"],
+    ["Java", "Spring Boot", "Angular", "PostgreSQL", "Kafka", "Docker", "Kubernetes"])
+WORK = [("User Profile Management", None, MINT, art_user,
+    "The backend for an app that stores people's details, ready for other apps to use.",
+    ["Add, find, update and delete users", "Search by a range of marks", "Clear error when a user isn't found"], ["Java 21", "Spring Boot", "Spring Data JPA", "MySQL"]),
+  ("Vehicle Management Portal", None, AMBER, art_car,
+    "A web app for keeping a list of vehicles, with brand, model, type and cost.",
+    ["Pages to add, list and update vehicles", "Find a vehicle by its ID", "Records saved with Hibernate"], ["Java", "Spring MVC", "Hibernate", "JSP", "MySQL"]),
+  ("Shopping Cart", None, BLUE, art_cart,
+    "A console app that models how an online shop links customers, carts and products.",
+    ["A cart for every customer", "Add, view and remove products", "Linked tables mapped in Java"], ["Java", "Hibernate", "MySQL", "Maven"])]
+def chips(p, x, y, items, maxw):
+    cx = x
+    for c in items:
+        w = width(c, 12, "bold") + 18
+        if cx > x and cx + w > x + maxw: cx, y = x, y + 30
+        p.rect(round(cx, 1), y, round(w, 1), 24, 12, SOFT).text(cx + 9, y + 16.3, c, 12, "bold", "#DCE2F0"); cx += w + 6
+    return y + 24
+def points(p, x, y, items, maxw, col):
+    for it in items:
+        p.add(f'<path d="M{x} {y-4.500}l3.500 3.500 6.500-7.500" fill="none" stroke="{col}" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>')
+        y = p.para(x + 18, y, it, maxw - 18, 14, fill="#D5DAE8", lead=1.4) + 24
+    return y
+def card(p, i, x, y, w, h, item, ah, k):
+    title, status, col, art, about, pts, tech = item
+    p.add(f'<clipPath id="k{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16"/></clipPath><g clip-path="url(#k{i})">')
+    p.rect(x, y, w, h, 0, BG).rect(x, y, w, ah, 0, col)
+    p.add(f'<g transform="translate({x + w/2 - 150*k:.1f} {y + ah/2 - 75*k:.1f}) scale({k})">'); art(p); p.add("</g></g>")
+    p.rect(x, y, w, h, 16, "none", LINE)
+    tx, tw, size = x + 20, w - 40, 19
+    size = min(size, tw / width(title, 1, "bold"))
+    p.text(tx, y + ah + 34, title, size, "bold")
+    ty = y + ah + 58
+    if status: p.text(tx, ty, status, 13.5, "bold", col); ty += 24
+    ty = p.para(tx, ty, about, tw, 14, lead=1.45) + 30
+    ty = points(p, tx, ty, pts, tw, col)
+    end = chips(p, tx, ty - 6, tech, tw)
+    assert end <= y + h - 14, (title, end, y + h)
+    return end + 20 - y
 def projects():
-    L = "Projects: User Profile Management, Vehicle Management Portal and BloodFlow"
-    p = Panel(860, 352, L); users(p, .5, .5, 423, 351); vehicle(p, 437, .5, 422, 206); blood(p, 437, 221, 422, 130.5); p.save("projects.svg")
-    p = Panel(380, 706, L); users(p, .5, .5, 379, 351); vehicle(p, .5, 366, 379, 200); blood(p, .5, 580, 379, 125); p.save("projects-phone.svg")
+    L = "Projects: BloodFlow, User Profile Management, Vehicle Management Portal and Shopping Cart"
+    p = Panel(860, 730, L)
+    title, status, col, art, about, pts, tech = FEATURE
+    p.add('<clipPath id="f"><rect x=".5" y=".5" width="859" height="291" rx="16"/></clipPath><g clip-path="url(#f)">')
+    p.rect(0, 0, 860, 292, 0, BG).rect(0, 0, 316, 292, 0, col).add('<g transform="translate(5 69) scale(1.020)">'); art(p); p.add("</g></g>")
+    p.rect(.5, .5, 859, 291, 16, "none", LINE)
+    p.text(344, 48, title, 25, "bold"); sw = width(status, 12.5, "bold") + 22; tx = 344 + width(title, 25, "bold") + 14
+    p.rect(round(tx, 1), 29, round(sw, 1), 25, 12.5, "#46211F").text(tx + 11, 46, status, 12.5, "bold", "#FFA99C")
+    y = p.para(344, 78, about, 488, 15) + 32
+    y = points(p, 344, y, pts, 488, col); end = chips(p, 344, y - 4, tech, 490); assert end <= 280, end
+    for i, it in enumerate(WORK): card(p, i, .5 + i * 291, 307, 277, 422, it, 138, .84)
+    p.save("projects.svg")
+    probe = Panel(380, 9999, L); hs = [round(card(probe, i, .5, 0, 379, 9000, it, 160, 1)) for i, it in enumerate([FEATURE] + WORK)]
+    p = Panel(380, sum(hs) + 14 * 3 + 1, L); y = .5
+    for i, (it, h) in enumerate(zip([FEATURE] + WORK, hs)): card(p, i, .5, y, 379, h, it, 160, 1); y += h + 14
+    p.save("projects-phone.svg")
 
 
 # ---- Practice repositories -----------------------------------------------------------
