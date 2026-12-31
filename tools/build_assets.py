@@ -195,9 +195,9 @@ ICON = {
  "CRM": '<path d="M3 4h22l-8.500 10v9l-5 3V14z"/>',
  "HRMS": '<circle cx="10" cy="9" r="4.500"/><path d="M2 24c0-5 3-8 8-8s8 3 8 8M18 5a4.500 4.500 0 0 1 0 8M21.500 16.500c3 1 4.500 3.500 4.500 7.500"/>'}
 PRODUCTS = [
- ("POS", AMBER, "#3A2C16", "Point of sale", "For running a restaurant: orders, billing and inventory in one place."),
- ("CRM", BLUE, "#1B2C50", "Customer relationships", "For sales teams: following customers through each step of a sale."),
- ("HRMS", MINT, "#163B37", "Human resources", "For managing people: employee records, attendance and leave.")]
+ ("POS", AMBER, "#3A2C16", "Point of sale", "Billing, kitchen orders, inventory and reports for restaurants, across dine-in, takeaway and delivery."),
+ ("CRM", BLUE, "#1B2C50", "Customer relationships", "Customer relationships and the day-to-day workflows of the sales teams who look after them."),
+ ("HRMS", MINT, "#163B37", "Human resources", "Employee records, attendance, leave and everyday workforce operations, connected in one system.")]
 def product(p, x, y, w, h, item):
     k, col, tint, sub, desc = item
     p.rect(x, y, w, h, 14, CARD, LINE).rect(x + 20, y + 20, 48, 48, 12, tint)
@@ -206,11 +206,11 @@ def product(p, x, y, w, h, item):
     p.para(x + 20, y + 102, desc, w - 40, 15)
 def experience():
     L = "INNTRYX POS, CRM and HRMS: the three products I work on"
-    p = Panel(860, 170, L)
-    for i, it in enumerate(PRODUCTS): product(p, .5 + i * 291, .5, 277, 169, it)
+    p = Panel(860, 192, L)
+    for i, it in enumerate(PRODUCTS): product(p, .5 + i * 291, .5, 277, 191, it)
     p.save("products.svg")
-    p = Panel(380, 474, L)
-    for i, it in enumerate(PRODUCTS): product(p, .5, .5 + i * 162, 379, 148, it)
+    p = Panel(380, 540, L)
+    for i, it in enumerate(PRODUCTS): product(p, .5, .5 + i * 184, 379, 170, it)
     p.save("products-phone.svg")
 
 
@@ -274,6 +274,27 @@ def projects():
     p = Panel(380, 706, L); users(p, .5, .5, 379, 351); vehicle(p, .5, 366, 379, 200); blood(p, .5, 580, 379, 125); p.save("projects-phone.svg")
 
 
+# ---- Practice repositories -----------------------------------------------------------
+REPOS = [("Servlets-and-JSP", "6 projects", "#FF8A7A", "Servlet lifecycle, a calculator, a car database using JDBC, and a student management system."),
+         ("Hibernate", "13 projects", AMBER, "Every relationship type, HQL, native SQL and Criteria queries, two levels of caching, and a shopping cart."),
+         ("Spring-Core", "7 projects", MINT, "Dependency injection, autowiring, XML and annotation setup, and a player database with search and updates."),
+         ("Spring-MVC", "10 projects", BLUE, "From a first container example to a student app that adds, lists, finds, updates and deletes records.")]
+def repo(p, x, y, w, h, item):
+    name, count, col, desc = item
+    p.rect(x, y, w, h, 14, CARD, LINE)
+    p.add(f'<g transform="translate({x+22} {y+22})" fill="none" stroke="{col}" stroke-width="2" stroke-linejoin="round"><path d="M1 3a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2z"/></g>')
+    p.text(x + 54, y + 38, name, 17.5, "bold").text(x + w - 22, y + 38, count, 13.5, "bold", col, "end")
+    p.para(x + 22, y + 72, desc, w - 44, 15)
+def repos():
+    L = "Practice repositories: Servlets-and-JSP, Hibernate, Spring-Core and Spring-MVC"
+    p = Panel(860, 266, L)
+    for i, it in enumerate(REPOS): repo(p, .5 + i % 2 * 437, .5 + i // 2 * 140, 422, 125, it)
+    p.save("repos.svg")
+    p = Panel(380, 592, L)
+    for i, it in enumerate(REPOS): repo(p, .5, .5 + i * 150, 379, 137, it)
+    p.save("repos-phone.svg")
+
+
 # ---- Java full stack journey ------------------------------------------------------
 CORAL = "#FF8A7A"
 PATH = [("Foundations", AMBER, [
@@ -325,4 +346,4 @@ def buttons():
 
 if __name__ == "__main__":
     fetch()
-    for build in (banner, experience, stack, projects, path, buttons): build()
+    for build in (banner, experience, stack, projects, repos, path, buttons): build()

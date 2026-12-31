@@ -13,13 +13,32 @@
 
 ## About me
 
-I'm a software engineer at [Dhruv Technology & System Solutions](https://www.dhruvtss.in/), where I've worked since October 2025. I build features for INNTRYX, the company's suite of business software: a point of sale for restaurants, a CRM for sales teams and an HRMS for managing employees.
+I'm a software engineer in India who works across the full stack. By day I build business software with C#, .NET, React and TypeScript. In my own time I build backend projects in Java, and my public repositories show how I learned it, one step at a time.
 
-I work on both sides of these products. On the frontend, that means building interfaces in React, TypeScript and Tailwind CSS. On the backend, it means C#, .NET 10 and MySQL. Each product serves a different kind of business user, so a big part of the job is understanding how they work and turning that into software that is clear to use and easy to maintain.
+### At work
 
-Outside work, I build backend projects in Java. I started with core Java, SQL and JDBC, then moved on to servlets, Hibernate, Spring and Spring Boot. Learning it in that order showed me what each framework takes care of, and why.
+I joined [Dhruv Technology & System Solutions](https://www.dhruvtss.in/) in October 2025. I work on INNTRYX, the company's suite of business software, and contribute to three of its products: a point of sale for restaurants, a CRM for sales teams and an HRMS for managing employees.
 
-**What I'm exploring now**
+I work on both sides of these products, from the screens people use to the backend code and the MySQL data behind them. Each product serves a different kind of business user. A cashier in a busy restaurant needs something very different from an HR manager, so a big part of the job is understanding how people work and turning that into software that is clear to use and easy to maintain.
+
+### In my own repositories
+
+I have six public Java repositories with 38 projects between them. Two are standalone applications, a REST API and a vehicle records portal, which you can read about under [Projects](#projects). The other four are practice repositories, each covering one part of Java backend development.
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/repos-phone.svg" />
+  <img src="./assets/repos.svg" width="100%" alt="Servlets-and-JSP, 6 projects: servlet lifecycle, a calculator, a car database using JDBC, and a student management system. Hibernate, 13 projects: every relationship type, HQL, native SQL and Criteria queries, two levels of caching, and a shopping cart. Spring-Core, 7 projects: dependency injection, autowiring, XML and annotation setup, and a player database with search and updates. Spring-MVC, 10 projects: from a first container example to a student app that adds, lists, finds, updates and deletes records." />
+</picture>
+</p>
+
+I also have a private project, BloodFlow, a full-stack platform for managing a blood bank.
+
+### What I'm learning
+
+I learn by building. I started with core Java, SQL and JDBC, then moved on to servlets, Hibernate, Spring and Spring Boot, writing small projects for each topic before combining them into applications. Learning it in that order showed me what each framework takes care of, and why.
+
+Right now I'm going deeper into:
 
 - **Backend architecture:** separating responsibilities so a codebase stays easy to change as it grows
 - **API design:** predictable endpoints, consistent responses and useful error messages
@@ -33,10 +52,15 @@ October 2025 – Present · India
 
 I contribute to the frontend and backend of three INNTRYX products.
 
+- **Frontend:** building screens and features in React and TypeScript, styled with Tailwind CSS
+- **Backend:** writing the C# and .NET 10 code that supports those features
+- **Data:** working with MySQL to store and query the information each product depends on
+- **Business workflows:** supporting restaurant operations, improving customer and sales processes, and managing employee information
+
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/products-phone.svg" />
-  <img src="./assets/products.svg" width="100%" alt="INNTRYX POS, for running a restaurant: orders, billing and inventory. INNTRYX CRM, for sales teams: following customers through each step of a sale. INNTRYX HRMS, for managing people: employee records, attendance and leave." />
+  <img src="./assets/products.svg" width="100%" alt="INNTRYX POS: billing, kitchen orders, inventory and reports for restaurants, across dine-in, takeaway and delivery. INNTRYX CRM: customer relationships and the day-to-day workflows of sales teams. INNTRYX HRMS: employee records, attendance, leave and everyday workforce operations." />
 </picture>
 </p>
 
