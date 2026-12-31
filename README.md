@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/banner-phone.svg" />
-  <img src="./assets/banner.svg" width="100%" alt="SAI SUHAS Y, Software Engineer at Dhruv Technology &amp; System Solutions, India. Full stack developer with professional experience in .NET and React, and hands-on skills in Java and Spring Boot. Experience: building POS, CRM and HRMS products since October 2025. Skills: C#, .NET 10, MySQL, React, TypeScript and Tailwind CSS. Java projects: 38 projects, from first servlets to a Spring Boot REST API." />
+  <img src="./assets/banner.svg" width="100%" alt="SAI SUHAS Y, Software Engineer at Dhruv Technology &amp; System Solutions, India. Java full stack developer with hands-on Spring Boot projects and professional experience in React and .NET. Experience: building POS, CRM and HRMS products since October 2025. Skills: Java, Spring Boot, Hibernate, React, TypeScript and MySQL. Java projects: 38 projects, from first servlets to a Spring Boot REST API." />
 </picture>
 </p>
 
@@ -13,11 +13,13 @@
 
 ## About me
 
-I'm a full stack software engineer with professional experience building business applications. Since October 2025 I've been developing frontend and backend features for three products: a restaurant point of sale, a CRM and an HRMS. I also have hands-on experience in Java backend development, with 38 projects in my public repositories covering JDBC, Hibernate, Spring and Spring Boot.
+I'm a Java full stack developer. My public repositories hold 38 Java projects covering JDBC, Hibernate, Spring and Spring Boot, and I'm now building BloodFlow, a blood bank platform with a Spring Boot backend and an Angular frontend.
+
+I also have professional experience building business applications. Since October 2025 I've been developing frontend and backend features with React, .NET and MySQL for three products: a restaurant point of sale, a CRM and an HRMS.
 
 **My skills**
 
-- **Backend development:** C# and .NET 10 at work, and Java with Spring Boot and Spring MVC in my own projects
+- **Backend development:** Java with Spring Boot, Spring MVC and Hibernate in my own projects, and C# with .NET 10 at work
 - **Frontend development:** React, TypeScript and Tailwind CSS for modern interfaces, and HTML, CSS and JSP for server-rendered pages
 - **REST APIs:** layered controllers, services and repositories, with consistent responses and central error handling
 - **Databases:** MySQL, SQL queries, entity relationships and caching, using Hibernate, JPA, Spring Data JPA and JDBC
@@ -219,15 +221,10 @@ These are the projects I build in my own time. The smaller applications each foc
   <a href="mailto:saisuhaskampli@gmail.com"><img src="./assets/contact-email.svg" alt="Send me an email: saisuhaskampli@gmail.com" /></a>
 </p>
 
-**Roles I'm looking for:**
+**The role I'm looking for: Java Full Stack Developer**
 
-- **Full stack developer:** C#, .NET, React, TypeScript and MySQL, which I use at work every day
-- **.NET backend developer:** web APIs, Entity Framework Core, database design and automated testing
-- **Java backend developer:** Java, Spring Boot, Hibernate and MySQL, from the projects I build in my own time
-
-**You can also talk to me about:**
-
-- **Java development:** Spring Boot, Hibernate and how BloodFlow is put together
-- **My projects:** questions, suggestions, or anything you would have done differently
+- **Backend:** Java, Spring Boot, Spring MVC, Hibernate and REST APIs
+- **Frontend:** React, TypeScript, Tailwind CSS, HTML and CSS
+- **Database:** MySQL, SQL and Spring Data JPA
 
 Thanks for reading this far. Let's connect!

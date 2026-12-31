@@ -128,11 +128,11 @@ class Panel:
 # ---- Banner: name on the left, info cards on the right ----------------------------
 INFO = [("Experience", "Building POS, CRM and HRMS products since October 2025", AMBER, "#3A2C16",
          '<rect x="2" y="7" width="20" height="14" rx="2.500"/><path d="M8 7V4.500A1.500 1.500 0 0 1 9.500 3h5A1.500 1.500 0 0 1 16 4.500V7M2 13h20"/>'),
-        ("Skills", "C#, .NET 10, MySQL, React, TypeScript and Tailwind CSS", BLUE, "#1B2C50",
+        ("Skills", "Java, Spring Boot, Hibernate, React, TypeScript and MySQL", BLUE, "#1B2C50",
          '<path d="M12 3l10 5-10 5L2 8zM2 12.500l10 5 10-5M2 17l10 5 10-5"/>'),
         ("Java projects", "38 projects, from first servlets to a Spring Boot REST API", MINT, "#163B37",
          '<path d="M8 7l-6 5 6 5M16 7l6 5-6 5M13.500 4l-3 16"/>')]
-TAG = "Full stack developer with professional experience in .NET and React, and hands-on skills in Java and Spring Boot."
+TAG = "Java full stack developer with hands-on Spring Boot projects and professional experience in React and .NET."
 NAME = "SAI SUHAS Y"
 def info(p, x, y, w, h, item):
     title, body, col, tint, icon = item
