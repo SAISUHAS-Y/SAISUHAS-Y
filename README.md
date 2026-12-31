@@ -58,12 +58,7 @@ Right now I'm going deeper into:
 **Software Engineer at Dhruv Technology & System Solutions Private Limited**<br />
 October 2025 – Present · India
 
-I contribute to the frontend and backend of three INNTRYX products.
-
-- **Frontend:** building screens and features in React and TypeScript, styled with Tailwind CSS
-- **Backend:** writing the C# and .NET 10 code that supports those features
-- **Data:** working with MySQL to store and query the information each product depends on
-- **Business workflows:** supporting restaurant operations, improving customer and sales processes, and managing employee information
+I develop features across the INNTRYX suite, usually from the React screen through the .NET API to the MySQL tables behind it. Most of my recent work is on the HRMS.
 
 <p>
 <picture>
@@ -71,6 +66,27 @@ I contribute to the frontend and backend of three INNTRYX products.
   <img src="./assets/products.svg" width="100%" alt="INNTRYX POS: billing, kitchen orders, inventory and reports for restaurants, across dine-in, takeaway and delivery. INNTRYX CRM: customer relationships and the day-to-day workflows of sales teams. INNTRYX HRMS: employee records, attendance, leave and everyday workforce operations." />
 </picture>
 </p>
+
+### What I've built in the HRMS
+
+- **Attendance:** clock-in and break tracking, working hours and overtime calculations, correction requests, and location checks for clocking in
+- **Leave and shift rosters:** leave screens and a leave calendar, date validation, and roster planning with shift changes
+- **Reports:** more than 15 reports on attendance, leave, rosters and headcount, with search, filters, and CSV and PDF export
+- **Dashboards:** role-based views for employees and HR, and a dashboard of key workforce figures and pending approvals
+- **Onboarding and employee records:** setting up new organisations and employees, mobile number verification, identity and bank detail validation, profiles, and resignations
+
+### What I've built in the POS
+
+- **Public website:** responsive product pages, demo booking, faster-loading images and search engine optimisation
+- **Connection to the HRMS:** bringing a business's existing details across from the POS, so they don't have to be entered again
+
+### How I work
+
+- **Frontend:** React, TypeScript, Redux Toolkit and Tailwind CSS, with clear loading, error and retry states
+- **Backend:** C# and .NET 10 web APIs in a layered structure, with Entity Framework Core, validation and role-based permissions
+- **Database:** MySQL schema changes delivered as versioned migrations
+- **Testing:** automated tests with xUnit on the backend and Vitest on the frontend
+- **Teamwork:** turning approved designs into working features, with pull requests and task tracking in Azure DevOps
 
 ## Tech stack
 
