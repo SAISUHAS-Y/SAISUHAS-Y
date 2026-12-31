@@ -114,7 +114,7 @@ INNTRYX CRM gives sales teams one place to manage customer relationships and kee
 
 ## Projects
 
-What I build in my own time, from a full platform to smaller applications that each focus on one part of Java development.
+These are the projects I build in my own time. The smaller applications each focus on one part of Java development: designing a REST API, building web pages on the server, or storing related data. BloodFlow brings those skills together in one large system, along with the tools needed to test, deploy and monitor it.
 
 <p>
 <picture>
@@ -122,6 +122,84 @@ What I build in my own time, from a full platform to smaller applications that e
   <img src="./assets/projects.svg" width="100%" alt="BloodFlow, in progress: a system for the daily work of a blood bank, from donors and testing to stock and hospital requests, with a Java and Spring Boot backend, an Angular frontend, PostgreSQL, Kafka, Docker and Kubernetes. The platform is in place and the business features come next. User Profile Management: the backend for an app that stores people's details, built with Java 21, Spring Boot, Spring Data JPA and MySQL. Vehicle Management Portal: a web app for keeping a list of vehicles, built with Java, Spring MVC, Hibernate, JSP and MySQL. Shopping Cart: a console app that models how an online shop links customers, carts and products, built with Java, Hibernate, MySQL and Maven." />
 </picture>
 </p>
+
+### BloodFlow
+
+**What it is:** a system to help a blood bank run its daily work.
+
+**Why it matters:** a blood bank has to know what blood it has, who donated it, whether it has been tested and which patients it is safe for. A mistake at any step can put a patient at risk, so every donation needs to be tracked from start to finish.
+
+**The journey it is designed to manage:**
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/bloodflow-phone.svg" />
+  <img src="./assets/bloodflow.svg" width="100%" alt="1. Appointment: a donor books a time to give blood. 2. Screening: staff check that the donor is fit to donate. 3. Donation: the donation is linked to the donor. 4. Testing: the lab tests the blood for safety. 5. Stock: safe blood is stored by group and expiry date. 6. Request: a hospital asks for blood and receives a match." />
+</picture>
+</p>
+
+**How it is built:**
+
+- **Screens:** I designed the whole system first as a clickable React mockup. It covers 29 areas, with different views for six roles, including donors, lab technicians and managers. The real frontend uses Angular.
+- **Backend:** the main application is written in Java with Spring Boot and divided into 23 modules, such as donors, testing, stock and hospital requests. Smaller services look after accounts, files, notifications and scheduled jobs.
+- **Data:** information is stored in PostgreSQL. Kafka carries messages between services, so one part can react when something changes in another.
+- **Security:** people sign in through Keycloak, and every request passes through one gateway that checks who is asking.
+- **Testing and delivery:** GitHub Actions workflows build, test and scan the code. Docker packages each service, and Kubernetes setups describe how to run them.
+- **Monitoring:** Prometheus and Grafana show whether the system is healthy and raise an alert when something goes wrong.
+
+**Where it stands today:**
+
+| Done | Next |
+| :-- | :-- |
+| Clickable mockup of the full system | Business features in the backend, such as donors and stock |
+| Backend structure, sign-in and databases | Angular screens for those features |
+| Docker setup, monitoring, and backup and restore | Connecting the screens to the backend |
+
+### User Profile Management
+
+**What it is:** a REST API that stores people's details. It has no screens of its own; other applications send it requests and get data back.
+
+**What you can do with it:**
+
+- Add a new user with a name, an email address and marks
+- See every user, or find one by ID
+- Update a user's details
+- Delete a user by ID or by name
+- List the users whose marks fall between two numbers
+
+**How it works:** a request first reaches the controller, which passes it to the service. The service applies the rules and asks the repository to read or save data in MySQL. A successful reply always has the same three parts: a status, a message and the data. If the user doesn't exist, the reply is a clear "not found" message.
+
+**Built with:** Java 21, Spring Boot, Spring Data JPA, MySQL
+
+### Vehicle Management Portal
+
+**What it is:** a web application for keeping a list of vehicles, used entirely from the browser.
+
+**What you can do with it:**
+
+- Add a vehicle with its brand, model, type and cost
+- See all vehicles in one list
+- Open a vehicle by its ID and update it
+- Delete a vehicle
+
+**How it works:** someone fills in a form or clicks a link, and Spring MVC sends that request to the right method. Hibernate reads or saves the record in MySQL, and a JSP page shows the result. The pages are created on the server, so the browser only has to display them.
+
+**Built with:** Java, Spring MVC, Hibernate, JSP, MySQL
+
+### Shopping Cart
+
+**What it is:** a console application that models the data behind an online shop.
+
+**What you can do with it:**
+
+- Add products with a name, brand and price
+- Create a customer who has their own cart
+- Put products in the cart, or take them out
+- See everything in a customer's cart
+
+**How it works:** the project is about how records connect to each other. Each customer has one cart. A cart can hold many products, and the same product can be in many carts. Hibernate turns those connections into MySQL tables, so the code works with customers and carts instead of writing SQL for each step.
+
+**Built with:** Java, Hibernate, MySQL, Maven
 
 ## My Java full stack journey
 

@@ -302,6 +302,25 @@ def projects():
     p.save("projects-phone.svg")
 
 
+# ---- BloodFlow: the journey of a donation -------------------------------------------
+FLOW = [("Appointment", "A donor books a time to give blood"), ("Screening", "Staff check that the donor is fit to donate"),
+        ("Donation", "The donation is linked to the donor"), ("Testing", "The lab tests the blood for safety"),
+        ("Stock", "Safe blood is stored by group and expiry date"), ("Request", "A hospital asks for blood and receives a match")]
+def flow():
+    L = "The journey of a blood donation in BloodFlow"
+    p = Panel(860, 176, L).rect(.5, .5, 859, 175, 16, BG, LINE)
+    p.add('<path d="M42 46H737" stroke="#5A3340" stroke-width="2"/>')
+    for i, (t, d) in enumerate(FLOW):
+        x = 42 + i * 139; node(p, x, 46, i + 1, RED)
+        p.text(x - 13, 88, t, 15.5, "bold"); p.para(x - 13, 111, d, 122, 13.5, lead=1.42)
+    p.save("bloodflow.svg")
+    p = Panel(380, 516, L).rect(.5, .5, 379, 515, 16, BG, LINE).add('<path d="M34 38V438" stroke="#5A3340" stroke-width="2"/>')
+    for i, (t, d) in enumerate(FLOW):
+        y = 38 + i * 80; node(p, 34, y, i + 1, RED)
+        p.text(62, y + 6, t, 17, "bold"); p.para(62, y + 30, d, 296, 15, lead=1.4)
+    p.save("bloodflow-phone.svg")
+
+
 # ---- Practice repositories -----------------------------------------------------------
 REPOS = [("Servlets-and-JSP", "6 projects", "#FF8A7A", "Servlet lifecycle, a calculator, a car database using JDBC, and a student management system."),
          ("Hibernate", "13 projects", AMBER, "Every relationship type, HQL, native SQL and Criteria queries, two levels of caching, and a shopping cart."),
@@ -374,4 +393,4 @@ def buttons():
 
 if __name__ == "__main__":
     fetch()
-    for build in (banner, experience, stack, projects, repos, path, buttons): build()
+    for build in (banner, experience, stack, projects, flow, repos, path, buttons): build()
