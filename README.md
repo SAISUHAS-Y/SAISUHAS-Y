@@ -77,8 +77,15 @@ I develop features across the INNTRYX suite, usually from the React screen throu
 
 ### What I've built in the POS
 
-- **Public website:** responsive product pages, demo booking, faster-loading images and search engine optimisation
-- **Connection to the HRMS:** bringing a business's existing details across from the POS, so they don't have to be entered again
+- **Public website:** responsive home, product, FAQ and contact pages that work well on phones, tablets and desktops
+- **Faster loading:** splitting the app so public visitors download only the pages they need, with lighter image formats and fonts
+- **Search visibility:** pre-rendered pages, structured data and sitemaps, with an automatic check that catches mistakes in the finished build
+- **Demo booking:** letting restaurants ask for a demo at a date and time that suits them, with validation on the form
+- **Connection to the HRMS:** API endpoints that bring a business's existing details and locations across from the POS, so they don't have to be entered again
+
+### The CRM
+
+The CRM gives sales teams one place to manage customer relationships and keep track of each sale. It uses the same foundations as the rest of the suite: a React and TypeScript frontend, .NET services and MySQL.
 
 ### How I work
 
