@@ -58,7 +58,7 @@ Right now I'm going deeper into:
 **Software Engineer at Dhruv Technology & System Solutions Private Limited**<br />
 October 2025 – Present · India
 
-I develop features across the INNTRYX suite, usually from the React screen through the .NET API to the MySQL tables behind it. Most of my recent work is on the HRMS.
+I develop features across the INNTRYX suite, usually from the React screen through the .NET API to the MySQL tables behind it.
 
 <p>
 <picture>
