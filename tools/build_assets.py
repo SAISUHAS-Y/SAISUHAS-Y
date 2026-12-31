@@ -274,26 +274,46 @@ def projects():
     p = Panel(380, 706, L); users(p, .5, .5, 379, 351); vehicle(p, .5, 366, 379, 200); blood(p, .5, 580, 379, 125); p.save("projects-phone.svg")
 
 
-# ---- Java path -------------------------------------------------------------------
-PATH = [("Servlets and JSP", "Request lifecycle, forms, JDBC and a student management system"),
-        ("Hibernate and JPA", "Entity relationships, HQL, Criteria queries, caching and a shopping cart"),
-        ("Spring Core", "Dependency injection, autowiring and layered applications"),
-        ("Spring MVC", "Controllers, views and a database-backed student app"),
-        ("Spring Boot", "A layered REST API with central error handling")]
+# ---- Java full stack journey ------------------------------------------------------
+CORAL = "#FF8A7A"
+PATH = [("Foundations", AMBER, [
+            ("Core Java", "Classes, inheritance, interfaces, collections and exceptions"),
+            ("SQL and MySQL", "Tables, and queries to add, find, update and delete data"),
+            ("JDBC", "Connecting Java to MySQL with prepared statements")]),
+        ("Java on the web", CORAL, [
+            ("HTML and CSS", "Pages and forms that send data to a Java backend"),
+            ("Servlets and JSP", "Request lifecycle, forms and a student management system")]),
+        ("Frameworks", MINT, [
+            ("Hibernate and JPA", "Entity relationships, HQL, caching and a shopping cart"),
+            ("Spring Core", "Dependency injection, autowiring and layered applications"),
+            ("Spring MVC", "Controllers, views and a database-backed student app"),
+            ("Spring Boot", "REST APIs, Spring Data JPA and central error handling")]),
+        ("Full stack", BLUE, [
+            ("React", "Interfaces with TypeScript and Tailwind CSS, used at work")])]
+STEPS = [(phase if i == 0 else None, col, t, d) for phase, col, items in PATH for i, (t, d) in enumerate(items)]
+def node(p, cx, cy, n, col):
+    p.add(f'<circle cx="{cx}" cy="{cy}" r="13" fill="{col}"/>').text(cx, cy + 4.6, str(n), 13, "bold", BG, "middle")
 def path():
-    L = "How I learned Java backend development, from servlets to Spring Boot"
-    p = Panel(860, 188, L).rect(.5, .5, 859, 187, 16, BG, LINE)
-    p.add(f'<path d="M34 42H690" stroke="{LINE}" stroke-width="2"/>')
-    for i, (t, d) in enumerate(PATH):
-        x = 26 + i * 164; last = i == 4
-        p.add(f'<circle cx="{x+8}" cy="42" r="8" fill="{MINT if last else BG}" stroke="{MINT}" stroke-width="2.500"/>')
-        p.text(x, 82, t, 15.5, "bold"); p.para(x, 106, d, 146, 13.5, lead=1.45)
+    L = "My Java full stack journey, from core Java to React"
+    p = Panel(860, 414, L).rect(.5, .5, 859, 413, 16, BG, LINE)
+    x0, step, y1, y2 = 45, 161, 64, 272
+    p.add(f'<path d="M{x0} {y1}H824q14 0 14 14V194q0 14-14 14H32q-14 0-14 14V{y2-14}q0 14 14 14H{x0+4*step}" fill="none" stroke="#3A4870" stroke-width="2"/>')
+    for i, (phase, col, t, d) in enumerate(STEPS):
+        cx, cy = x0 + i % 5 * step, y1 if i < 5 else y2
+        if phase: p.text(cx - 13, cy - 26, phase, 13.5, "bold", col)
+        node(p, cx, cy, i + 1, col)
+        p.text(cx - 13, cy + 42, t, 15.5, "bold"); p.para(cx - 13, cy + 65, d, 142, 13.5, lead=1.42)
     p.save("java-path.svg")
-    p = Panel(380, 480, L).rect(.5, .5, 379, 479, 16, BG, LINE).add(f'<path d="M32 36V396" stroke="{LINE}" stroke-width="2"/>')
-    for i, (t, d) in enumerate(PATH):
-        y = 36 + i * 90
-        p.add(f'<circle cx="32" cy="{y}" r="8" fill="{MINT if i == 4 else BG}" stroke="{MINT}" stroke-width="2.500"/>')
-        p.text(58, y + 6, t, 17, "bold"); p.para(58, y + 30, d, 298, 15, lead=1.4)
+    H = 30 + 88 * len(STEPS) + 34 * len(PATH)
+    p = Panel(380, H, L).rect(.5, .5, 379, H - 1, 16, BG, LINE)
+    y, ys = 32, []
+    for phase, *_ in STEPS:
+        y += 34 if phase else 0; ys.append(y); y += 88
+    p.add(f'<path d="M34 {ys[0]}V{ys[-1]}" stroke="#3A4870" stroke-width="2"/>')
+    for i, ((phase, col, t, d), y) in enumerate(zip(STEPS, ys)):
+        if phase: p.text(62, y - 25, phase, 14, "bold", col)
+        node(p, 34, y, i + 1, col)
+        p.text(62, y + 6, t, 17, "bold"); p.para(62, y + 30, d, 296, 15, lead=1.4)
     p.save("java-path-phone.svg")
 
 

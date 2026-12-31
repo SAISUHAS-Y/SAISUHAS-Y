@@ -17,7 +17,7 @@ I'm a software engineer at [Dhruv Technology & System Solutions](https://www.dhr
 
 I work on both sides of these products. On the frontend, that means building interfaces in React, TypeScript and Tailwind CSS. On the backend, it means C#, .NET 10 and MySQL. Each product serves a different kind of business user, so a big part of the job is understanding how they work and turning that into software that is clear to use and easy to maintain.
 
-Outside work, I build backend projects in Java. I started with servlets and plain JDBC, then moved on to Hibernate, Spring and Spring Boot. Learning it in that order showed me what each framework takes care of, and why.
+Outside work, I build backend projects in Java. I started with core Java, SQL and JDBC, then moved on to servlets, Hibernate, Spring and Spring Boot. Learning it in that order showed me what each framework takes care of, and why.
 
 **What I'm exploring now**
 
@@ -79,12 +79,12 @@ I contribute to the frontend and backend of three INNTRYX products.
 
 </details>
 
-## My path through Java
+## My Java full stack journey
 
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/java-path-phone.svg" />
-  <img src="./assets/java-path.svg" width="100%" alt="1. Servlets and JSP: request lifecycle, forms, JDBC and a student management system. 2. Hibernate and JPA: entity relationships, HQL, Criteria queries, caching and a shopping cart. 3. Spring Core: dependency injection, autowiring and layered applications. 4. Spring MVC: controllers, views and a database-backed student app. 5. Spring Boot: a layered REST API with central error handling." />
+  <img src="./assets/java-path.svg" width="100%" alt="Foundations: 1. Core Java, with classes, inheritance, interfaces, collections and exceptions. 2. SQL and MySQL. 3. JDBC with prepared statements. Java on the web: 4. HTML and CSS. 5. Servlets and JSP, with a student management system. Frameworks: 6. Hibernate and JPA. 7. Spring Core. 8. Spring MVC. 9. Spring Boot, with REST APIs and Spring Data JPA. Full stack: 10. React with TypeScript and Tailwind CSS, used at work." />
 </picture>
 </p>
 
