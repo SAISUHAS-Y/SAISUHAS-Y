@@ -27,7 +27,7 @@ I also have professional experience building business applications. Since Octobe
 
 ### At work
 
-At [Dhruv Technology & System Solutions](https://www.dhruvtss.in/), I work on INNTRYX, the company's suite of business software. I contribute across the full stack, from the screens people use to the backend code and the MySQL data behind them.
+At Dhruv Technology & System Solutions Private Limited, I work on INNTRYX, the company's suite of business software. I contribute across the full stack, from the screens people use to the backend code and the MySQL data behind them.
 
 Working on three products has given me experience with three different kinds of business user. A cashier in a busy restaurant needs something very different from a salesperson or an HR manager, so I start with how people work and turn that into software that is clear to use and easy to maintain.
 
