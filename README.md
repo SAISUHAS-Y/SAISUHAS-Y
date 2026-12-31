@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/banner-phone.svg" />
-  <img src="./assets/banner.svg" width="100%" alt="SAI SUHAS Y, Software Engineer at Dhruv Technology &amp; System Solutions, India. I build the software that restaurants, sales teams and HR departments run on." />
+  <img src="./assets/banner.svg" width="100%" alt="SAI SUHAS Y, Software Engineer at Dhruv Technology &amp; System Solutions, India. Full stack developer with professional experience in .NET and React, and hands-on skills in Java and Spring Boot. Experience: building POS, CRM and HRMS products since October 2025. Skills: C#, .NET 10, MySQL, React, TypeScript and Tailwind CSS. Java projects: 38 projects, from first servlets to a Spring Boot REST API." />
 </picture>
 </p>
 
@@ -13,13 +13,21 @@
 
 ## About me
 
-I'm a software engineer in India who works across the full stack. By day I build business software with C#, .NET, React and TypeScript. In my own time I build backend projects in Java, and my public repositories show how I learned it, one step at a time.
+I'm a full stack software engineer with professional experience building business applications. Since October 2025 I've been developing frontend and backend features for three products: a restaurant point of sale, a CRM and an HRMS. I also have hands-on experience in Java backend development, with 38 projects in my public repositories covering JDBC, Hibernate, Spring and Spring Boot.
+
+**My skills**
+
+- **Backend development:** C# and .NET 10 at work, and Java with Spring Boot and Spring MVC in my own projects
+- **Frontend development:** React, TypeScript and Tailwind CSS for modern interfaces, and HTML, CSS and JSP for server-rendered pages
+- **REST APIs:** layered controllers, services and repositories, with consistent responses and central error handling
+- **Databases:** MySQL, SQL queries, entity relationships and caching, using Hibernate, JPA, Spring Data JPA and JDBC
+- **Business applications:** restaurant billing and orders, customer and sales workflows, and employee management
 
 ### At work
 
-I joined [Dhruv Technology & System Solutions](https://www.dhruvtss.in/) in October 2025. I work on INNTRYX, the company's suite of business software, and contribute to three of its products: a point of sale for restaurants, a CRM for sales teams and an HRMS for managing employees.
+At [Dhruv Technology & System Solutions](https://www.dhruvtss.in/), I work on INNTRYX, the company's suite of business software. I contribute across the full stack, from the screens people use to the backend code and the MySQL data behind them.
 
-I work on both sides of these products, from the screens people use to the backend code and the MySQL data behind them. Each product serves a different kind of business user. A cashier in a busy restaurant needs something very different from an HR manager, so a big part of the job is understanding how people work and turning that into software that is clear to use and easy to maintain.
+Working on three products has given me experience with three different kinds of business user. A cashier in a busy restaurant needs something very different from a salesperson or an HR manager, so I start with how people work and turn that into software that is clear to use and easy to maintain.
 
 ### In my own repositories
 
@@ -36,7 +44,7 @@ I also have a private project, BloodFlow, a full-stack platform for managing a b
 
 ### What I'm learning
 
-I learn by building. I started with core Java, SQL and JDBC, then moved on to servlets, Hibernate, Spring and Spring Boot, writing small projects for each topic before combining them into applications. Learning it in that order showed me what each framework takes care of, and why.
+I started with core Java, SQL and JDBC, then moved on to servlets, Hibernate, Spring and Spring Boot, writing small projects for each topic before combining them into applications. Learning it in that order showed me what each framework takes care of, and why.
 
 Right now I'm going deeper into:
 

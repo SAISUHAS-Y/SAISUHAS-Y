@@ -125,67 +125,41 @@ class Panel:
             encoding="utf-8", newline="\n")
 
 
-# ---- Banner: the three products as app windows -------------------------------
-def window(p, x, y, k, name, accent, draw):
-    p.add(f'<g transform="matrix({.95*k:.3f} {-.17*k:.3f} 0 {k} {x} {y})">')
-    p.rect(7, 10, 236, 176, 12, "#0C1222", extra='fill-opacity=".28"')
-    p.rect(0, 0, 236, 176, 12, "#111930", "#334064")
-    p.rect(14, 13, 9, 9, 3, accent).text(30, 22, name, 12, "bold")
-    p.add('<path d="M0 34H236" stroke="#2A3554"/>')
-    draw(p); p.add("</g>")
-
-def pos_ui(p):
-    for i in range(6):
-        x, y = 14 + i % 3 * 42, 48 + i // 3 * 58
-        on = i in (0, 4)
-        p.rect(x, y, 36, 50, 7, AMBER if on else SOFT)
-        p.rect(x + 7, y + 34, 22, 4, 2, "#7A4B00" if on else "#4A577C")
-        p.add(f'<circle cx="{x+18}" cy="{y+18}" r="8" fill="{"#FFE0AE" if on else "#3A4668"}"/>')
-    p.rect(146, 48, 76, 108, 7, "#F6F2E9")
-    for i, w in enumerate((34, 26, 38, 22)):
-        p.rect(154, 59 + i * 13, w, 4, 2, "#8B8778").rect(204, 59 + i * 13, 10, 4, 2, "#B9B4A3")
-    p.add('<path d="M154 113H214" stroke="#B9B4A3" stroke-dasharray="3 3"/>').rect(154, 125, 60, 20, 5, AMBER)
-
-def crm_ui(p):
-    for c, n in enumerate((3, 2, 1)):
-        x = 14 + c * 71
-        p.rect(x, 47, 66, 116, 7, "#1A2340").rect(x + 8, 55, 24 + c * 6, 4, 2, "#6D7BA3")
-        for i in range(n):
-            hot = (c, i) in ((1, 0), (2, 0))
-            p.rect(x + 6, 67 + i * 31, 54, 26, 5, BLUE if hot else "#2C3860")
-            p.rect(x + 12, 74 + i * 31, 30, 4, 2, "#123063" if hot else "#7E8DB8").rect(x + 12, 82 + i * 31, 18, 4, 2, "#2F5CA6" if hot else "#53618C")
-
-def hr_ui(p):
-    off = {(0, 4), (1, 1), (2, 5), (3, 2), (3, 3)}
-    for r in range(4):
-        y = 49 + r * 29
-        p.add(f'<circle cx="24" cy="{y+9}" r="9" fill="#3A4668"/>').rect(40, y + 3, 38 - r % 2 * 8, 4, 2, "#8492BA").rect(40, y + 11, 24, 4, 2, "#4A577C")
-        for d in range(6):
-            p.rect(92 + d * 22, y, 17, 18, 4, SOFT if (r, d) in off else MINT)
-
-TAG = "I build the software that restaurants, sales teams and HR departments run on."
+# ---- Banner: name on the left, info cards on the right ----------------------------
+INFO = [("Experience", "Building POS, CRM and HRMS products since October 2025", AMBER, "#3A2C16",
+         '<rect x="2" y="7" width="20" height="14" rx="2.500"/><path d="M8 7V4.500A1.500 1.500 0 0 1 9.500 3h5A1.500 1.500 0 0 1 16 4.500V7M2 13h20"/>'),
+        ("Skills", "C#, .NET 10, MySQL, React, TypeScript and Tailwind CSS", BLUE, "#1B2C50",
+         '<path d="M12 3l10 5-10 5L2 8zM2 12.500l10 5 10-5M2 17l10 5 10-5"/>'),
+        ("Java projects", "38 projects, from first servlets to a Spring Boot REST API", MINT, "#163B37",
+         '<path d="M8 7l-6 5 6 5M16 7l6 5-6 5M13.500 4l-3 16"/>')]
+TAG = "Full stack developer with professional experience in .NET and React, and hands-on skills in Java and Spring Boot."
 NAME = "SAI SUHAS Y"
+def info(p, x, y, w, h, item):
+    title, body, col, tint, icon = item
+    p.rect(x + 5, y + 7, w, h, 14, "#7A4B00", extra='fill-opacity=".35"').rect(x, y, w, h, 14, "#111930")
+    p.rect(x + 16, y + h / 2 - 22, 44, 44, 11, tint)
+    p.add(f'<g transform="translate({x+26} {y+h/2-12})" fill="none" stroke="{col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">{icon}</g>')
+    p.text(x + 74, y + h / 2 - 15, title, 16, "bold")
+    p.para(x + 74, y + h / 2 + 6, body, w - 88, 13.5, fill="#C3CADC", lead=1.4)
 def banner():
     L = "SAI SUHAS Y, Software Engineer at Dhruv Technology & System Solutions"
     p = Panel(860, 340, L)
     p.add('<clipPath id="c"><rect width="860" height="340" rx="18"/></clipPath><g clip-path="url(#c)">')
-    p.rect(0, 0, 860, 340, 0, BG).add(f'<path d="M560 0H860V340H470Z" fill="{AMBER}"/>')
-    window(p, 638, 62, .88, "HRMS", MINT, hr_ui); window(p, 553, 112, .88, "CRM", BLUE, crm_ui); window(p, 468, 162, .88, "POS", AMBER, pos_ui)
-    p.add("</g>")
-    p.text(44, 92, "Software Engineer", 19, "bold", AMBER)
-    p.text(42, 148, NAME, 398 / width(NAME, 1, "display"), "display")
-    p.para(44, 190, TAG, 375, 18.5, fill="#D5DAE8", lead=1.5)
-    p.text(44, 296, "Dhruv Technology & System Solutions, India", 14, fill=MUTED)
+    p.rect(0, 0, 860, 340, 0, BG).add(f'<path d="M540 0H860V340H450Z" fill="{AMBER}"/></g>')
+    for i, it in enumerate(INFO): info(p, 558 - i * 25, 28 + i * 97, 278, 86, it)
+    p.text(44, 86, "Software Engineer", 19, "bold", AMBER)
+    p.text(42, 142, NAME, 398 / width(NAME, 1, "display"), "display")
+    p.para(44, 184, TAG, 385, 18.5, fill="#D5DAE8", lead=1.5)
+    p.text(44, 298, "Dhruv Technology & System Solutions, India", 14, fill=MUTED)
     p.save("banner.svg")
-    p = Panel(380, 500, L)
-    p.add('<clipPath id="c"><rect width="380" height="500" rx="16"/></clipPath><g clip-path="url(#c)">')
-    p.rect(0, 0, 380, 500, 0, BG).add(f'<path d="M0 306L380 242V500H0Z" fill="{AMBER}"/>')
-    window(p, 172, 254, .8, "HRMS", MINT, hr_ui); window(p, 95, 294, .8, "CRM", BLUE, crm_ui); window(p, 18, 334, .8, "POS", AMBER, pos_ui)
-    p.add("</g>")
+    p = Panel(380, 552, L)
+    p.add('<clipPath id="c"><rect width="380" height="552" rx="16"/></clipPath><g clip-path="url(#c)">')
+    p.rect(0, 0, 380, 552, 0, BG).add(f'<path d="M0 268L380 226V552H0Z" fill="{AMBER}"/></g>')
+    for i, it in enumerate(INFO): info(p, 20, 284 + i * 84, 340, 74, it)
     p.text(24, 48, "Software Engineer", 16, "bold", AMBER)
     p.text(23, 93, NAME, 332 / width(NAME, 1, "display"), "display")
     p.para(24, 126, TAG, 330, 16, fill="#D5DAE8")
-    p.text(24, 196, "Dhruv Technology & System Solutions, India", 13, fill=MUTED)
+    p.text(24, 208, "Dhruv Technology & System Solutions, India", 13, fill=MUTED)
     p.save("banner-phone.svg")
 
 
