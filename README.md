@@ -1,159 +1,93 @@
-<div align="center">
-
-  <img src="./assets/banner.svg" alt="SAI SUHAS Y — Software Engineer banner" width="100%" />
-
-  <h1>SAI SUHAS Y</h1>
-
-  <p>
-    <strong>Software Engineer</strong> at <a href="https://www.dhruvtss.in/">Dhruv Technology &amp; System Solutions</a>
-    <br />
-    <sub>C# &nbsp;·&nbsp; .NET 10 &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Tailwind CSS</sub>
-  </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/saisuhas-y/" aria-label="LinkedIn profile of SAI SUHAS Y">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn logo" width="16" height="16" align="absmiddle" />
-      &nbsp;LinkedIn
-    </a>
-    &nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/SAISUHAS-Y" aria-label="GitHub profile of SAI SUHAS Y">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F0F6FC" />
-        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/0D1117" />
-        <img src="https://cdn.simpleicons.org/github/F0F6FC" alt="GitHub logo" width="16" height="16" align="absmiddle" />
-      </picture>
-      &nbsp;GitHub
-    </a>
-    &nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="mailto:saisuhaskampli@gmail.com" aria-label="Email SAI SUHAS Y">
-      <img src="https://cdn.simpleicons.org/gmail/3FB950" alt="Email logo" width="16" height="16" align="absmiddle" />
-      &nbsp;Email
-    </a>
-  </p>
-
-</div>
-
----
-
-## About Me
-
-Software Engineer at [Dhruv Technology & System Solutions Private Limited](https://www.dhruvtss.in/), contributing to frontend and backend development across enterprise **POS**, **CRM**, and **HRMS** applications.
-
-My professional work spans **C#**, **.NET 10**, **MySQL**, **React**, **TypeScript**, and **Tailwind CSS**, with a focus on building clean, maintainable, and scalable software for real-world business workflows. Alongside my role, I pursue hands-on backend development and continuous learning in the Java ecosystem.
-
----
-
-## Professional Experience
-
-### Software Engineer · [Dhruv Technology & System Solutions Private Limited](https://www.dhruvtss.in/)
-
-`October 2025 – Present` &nbsp;·&nbsp; India
-
-Contributing to frontend and backend development across the **INNTRYX** product ecosystem.
-
-- **INNTRYX POS**
-  - Point-of-sale product development.
-  - Frontend and backend feature contributions.
-  - Restaurant operations and business workflows.
-
-- **INNTRYX CRM**
-  - Customer relationship management development.
-  - Frontend and backend feature contributions.
-  - Customer and sales workflow improvements.
-
-- **INNTRYX HRMS**
-  - Human resource management product development.
-  - Frontend and backend feature contributions.
-  - Workforce and employee management workflows.
-
----
-
-## Professional Technology Stack
-
-<p><sub>Technologies used across my professional frontend and backend engineering work at Dhruv TSS.</sub></p>
-
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C# logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>C#</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" alt=".NET logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>.NET&nbsp;10</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>MySQL</strong>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/banner-phone.svg" />
+  <img src="./assets/banner.svg" width="100%" alt="SAI SUHAS Y, Software Engineer at Dhruv Technology &amp; System Solutions, India. I build the software that restaurants, sales teams and HR departments run on." />
+</picture>
 </p>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>React</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>TypeScript</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Tailwind&nbsp;CSS</strong>
+<p align="center">
+  <a href="https://www.linkedin.com/in/saisuhas-y/"><img src="./assets/button-linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:saisuhaskampli@gmail.com"><img src="./assets/button-email.svg" height="44" alt="Send me an email" /></a>
 </p>
 
----
+## About me
 
-## Java Backend Development
+I'm a software engineer at [Dhruv Technology & System Solutions](https://www.dhruvtss.in/), where I've worked since October 2025. I build features for INNTRYX, the company's suite of business software: a point of sale for restaurants, a CRM for sales teams and an HRMS for managing employees.
 
-<p><sub>Personal projects, practical backend development, and continuous learning.</sub></p>
+I work on both sides of these products. On the frontend, that means building interfaces in React, TypeScript and Tailwind CSS. On the backend, it means C#, .NET 10 and MySQL. Each product serves a different kind of business user, so a big part of the job is understanding how they work and turning that into software that is clear to use and easy to maintain.
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Java</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="Spring Boot logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Spring&nbsp;Boot</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" alt="Hibernate logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Hibernate</strong>
-</p>
+Outside work, I build backend projects in Java. I started with servlets and plain JDBC, then moved on to Hibernate, Spring and Spring Boot. Learning it in that order showed me what each framework takes care of, and why.
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Framework logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Spring&nbsp;Framework</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="Apache Maven logo" width="24" height="24" align="absmiddle" />&nbsp;<strong>Maven</strong>
-</p>
+**What I'm exploring now**
 
-<p>
-  <code>Spring&nbsp;MVC</code> &nbsp;·&nbsp; <code>Spring&nbsp;Data&nbsp;JPA</code> &nbsp;·&nbsp; <code>JDBC</code> &nbsp;·&nbsp; <code>Servlets&nbsp;&amp;&nbsp;JSP</code>
-</p>
+- **Backend architecture:** separating responsibilities so a codebase stays easy to change as it grows
+- **API design:** predictable endpoints, consistent responses and useful error messages
+- **Modern frontend engineering:** typed, reusable React components
+- **Software quality:** code that the next developer can read and maintain
 
----
+## Experience
 
-## Featured Projects
+**Software Engineer at Dhruv Technology & System Solutions Private Limited**<br />
+October 2025 – Present · India
 
-### BloodFlow &nbsp;<sub><code>Private</code> · <code>Personal Project</code></sub>
-
-A private personal full-stack blood bank management platform. Repository and internal documentation remain private.
-
-<sub><em>Public Java repositories (including <strong>User-Profile-Management</strong>) are kept unlinked pending credential and documentation cleanup.</em></sub>
-
----
-
-## Currently Exploring
-
-- **Modern frontend engineering**
-- **Backend architecture**
-- **API development**
-- **Software quality and maintainability**
-
----
-
-## Connect With Me
+I contribute to the frontend and backend of three INNTRYX products.
 
 <p>
-  <a href="https://github.com/SAISUHAS-Y">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F0F6FC" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/0D1117" />
-      <img src="https://cdn.simpleicons.org/github/F0F6FC" alt="GitHub" width="18" height="18" align="absmiddle" />
-    </picture>
-    &nbsp;<strong>GitHub</strong>
-  </a>
-  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/saisuhas-y/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="18" height="18" align="absmiddle" />
-    &nbsp;<strong>LinkedIn</strong>
-  </a>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/products-phone.svg" />
+  <img src="./assets/products.svg" width="100%" alt="INNTRYX POS, for running a restaurant: orders, billing and inventory. INNTRYX CRM, for sales teams: following customers through each step of a sale. INNTRYX HRMS, for managing people: employee records, attendance and leave." />
+</picture>
 </p>
 
+## Tech stack
+
 <p>
-  <a href="mailto:saisuhaskampli@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/3FB950" alt="Email" width="18" height="18" align="absmiddle" />
-    &nbsp;<strong>saisuhaskampli@gmail.com</strong>
-  </a>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-phone.svg" />
+  <img src="./assets/stack.svg" width="100%" alt="Backend at work: C#, .NET 10, MySQL. Frontend at work: React, TypeScript, Tailwind CSS. Java in my own projects: Java, Spring Boot, Spring, Hibernate, Maven." />
+</picture>
 </p>
+
+## Projects
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/projects-phone.svg" />
+  <img src="./assets/projects.svg" width="100%" alt="User Profile Management: a REST API for creating, finding, updating and deleting user records, built with Java 21, Spring Boot 3.4, Spring Data JPA and MySQL. Vehicle Management Portal: a server-rendered web app for keeping vehicle records, built with Spring MVC, Hibernate, JSP and MySQL. BloodFlow: a full-stack platform for managing a blood bank, in a private repository." />
+</picture>
+</p>
+
+<details>
+<summary><b>How User Profile Management is built</b></summary>
+<br />
+
+- Controller, service and repository layers, with the service defined behind an interface
+- One wrapper for successful responses, so clients always get a status, a message and the data in the same shape
+- A central exception handler that turns a missing user into a clear 404 response
+- Queries by ID, by name and by a range of marks, using Spring Data JPA
+
+</details>
+
+<details>
+<summary><b>How Vehicle Management Portal is built</b></summary>
+<br />
+
+- Spring MVC configured in Java, with controller, service and repository layers
+- JSP pages for adding, listing and updating vehicles
+- Hibernate through the JPA EntityManager, with explicit transactions and MySQL for storage
+
+</details>
+
+## My path through Java
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/java-path-phone.svg" />
+  <img src="./assets/java-path.svg" width="100%" alt="1. Servlets and JSP: request lifecycle, forms, JDBC and a student management system. 2. Hibernate and JPA: entity relationships, HQL, Criteria queries, caching and a shopping cart. 3. Spring Core: dependency injection, autowiring and layered applications. 4. Spring MVC: controllers, views and a database-backed student app. 5. Spring Boot: a layered REST API with central error handling." />
+</picture>
+</p>
+
+## Get in touch
+
+If you'd like to talk about business software, .NET, React or Java, message me on [LinkedIn](https://www.linkedin.com/in/saisuhas-y/) or write to [saisuhaskampli@gmail.com](mailto:saisuhaskampli@gmail.com).
