@@ -385,6 +385,19 @@ def path():
     p.save("java-path-phone.svg")
 
 
+# ---- Contact cards (each one is a separate, clickable image) ---------------------------
+EMAIL = "saisuhaskampli@gmail.com"
+def contact():
+    envelope = f'<g transform="translate(35 39)" fill="none" stroke="{AMBER}" stroke-width="2.600" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="3" width="32" height="24" rx="4"/><path d="M2 6l15 12L32 6"/></g>'
+    for name, col, title, sub in (("linkedin", BLUE, "Message me on LinkedIn", "linkedin.com/in/saisuhas-y"), ("email", AMBER, "Send me an email", EMAIL)):
+        p = Panel(412, 108, f"{title}: {sub}").rect(0, 0, 412, 108, 16, col).rect(22, 24, 60, 60, 14, INK)
+        if name == "linkedin": p.text(52, 65, "in", 32, "bold", BLUE, "middle")
+        else: p.add(envelope)
+        p.text(100, 51, title, 19, "bold", "#0C1222").text(100, 76, sub, 15, fill="#1C2540")
+        p.add('<path d="M368 54h20m-8-8l8 8-8 8" fill="none" stroke="#0C1222" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/>')
+        p.save(f"contact-{name}.svg")
+
+
 def buttons():
     for f, label, fill, ink, stroke in (("linkedin", "Connect on LinkedIn", AMBER, "#1D1503", None), ("email", "Send me an email", BG, TEXT, LINE)):
         w = round(width(label, 15, "bold")) + 44
@@ -393,4 +406,4 @@ def buttons():
 
 if __name__ == "__main__":
     fetch()
-    for build in (banner, experience, stack, projects, flow, repos, path, buttons): build()
+    for build in (banner, experience, stack, projects, flow, repos, path, contact, buttons): build()

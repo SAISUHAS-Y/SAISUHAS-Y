@@ -210,6 +210,24 @@ These are the projects I build in my own time. The smaller applications each foc
 </picture>
 </p>
 
-## Get in touch
+## Let's connect
 
-If you'd like to talk about business software, .NET, React or Java, message me on [LinkedIn](https://www.linkedin.com/in/saisuhas-y/) or write to [saisuhaskampli@gmail.com](mailto:saisuhaskampli@gmail.com).
+**I'm open to new roles that match my experience.** If you're hiring, or know a team that is, I'd be glad to hear from you.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/saisuhas-y/"><img src="./assets/contact-linkedin.svg" alt="Message me on LinkedIn: linkedin.com/in/saisuhas-y" /></a>
+  <a href="mailto:saisuhaskampli@gmail.com"><img src="./assets/contact-email.svg" alt="Send me an email: saisuhaskampli@gmail.com" /></a>
+</p>
+
+**Roles I'm looking for:**
+
+- **Full stack developer:** C#, .NET, React, TypeScript and MySQL, which I use at work every day
+- **.NET backend developer:** web APIs, Entity Framework Core, database design and automated testing
+- **Java backend developer:** Java, Spring Boot, Hibernate and MySQL, from the projects I build in my own time
+
+**You can also talk to me about:**
+
+- **Java development:** Spring Boot, Hibernate and how BloodFlow is put together
+- **My projects:** questions, suggestions, or anything you would have done differently
+
+Thanks for reading this far. Let's connect!
